@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Main Activity Theme -->
+    <style name="MainActivityTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#008577</item>        <!-- Green ActionBar -->
+        <item name="colorAccent">#FA64FA</item>        <!-- Accent color -->
+        <item name="android:textColorPrimary">#000000</item> <!-- White title text -->
+    </style>
+
+    <!-- Second Activity Theme -->
+    <style name="SecondActivityTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#008577</item>        <!-- Same green ActionBar -->
+        <item name="colorAccent">#FF5722</item>
+        <item name="android:textColorPrimary">#000000</item>
+    </style>
+
+</resources>
